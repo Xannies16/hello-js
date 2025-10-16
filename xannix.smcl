@@ -1,0 +1,40 @@
+{smcl}
+{com}{sf}{ul off}{txt}{.-}
+      name:  {res}<unnamed>
+       {txt}log:  {res}C:\Users\ats computers\Desktop\My Project\xannix.smcl
+  {txt}log type:  {res}smcl
+ {txt}opened on:  {res}13 Oct 2025, 04:00:51
+
+{com}. ds
+{txt}{col 1}nameofthes~l{col 15}what~otherdo{col 29}buyfromven~s{col 43}wouldyouli~n
+{col 1}locationof~l{col 15}what~atherdo{col 29}schoolfeed~e{col 43}didyoutake~i
+{col 1}nameofsubd~t{col 15}whatwork~ndo{col 29}wheredoyou~s{col 43}howmuchmon~r
+{col 1}typeofschool{col 15}ingeneralh~o{col 29}doyouliket~s{col 43}VAR00001
+{col 1}amountofmo~t{col 15}howmanyoft~e{col 29}doyouusual~e{col 43}AgeofSchoo~n
+{col 1}amount_of_~y{col 15}Q{col 29}ifyoucompa~s{col 43}location_o~l
+{col 1}sexofchild{col 15}whichmeals~l{col 29}asidethesc~s{col 43}name_of_su~t
+{col 1}ageofchild{col 15}morningmeal{col 29}haveyoubee~a{col 43}type_of_sc~l
+{col 1}classofchild{col 15}afternoonm~l{col 29}forthepast~t{col 43}sex_of_child
+{col 1}wheredolive{col 15}eveningmeal{col 29}weight
+{col 1}religion{col 15}wheredoyou~l{col 29}height
+{col 1}whodoyouli~h{col 15}homeprepar~d{col 29}MUAC
+
+{com}. putexcel
+{err}cellexplist required
+{txt}{search r(100), local:r(100);}
+
+{com}. putexcel amount_of_money
+{res}{err}no Excel file specified
+{txt}{search r(198), local:r(198);}
+
+{com}. putexcel set "my excell"
+{res}
+{com}. putexcel set "my excell", replace
+{res}{txt}Note: File will be replaced when the first {cmd:putexcel} command is issued.
+
+{com}. putexcel A1 = " amount_of_money " B1 = "amount"
+{res}{txt}file {bf:my excell.xlsx} saved
+
+{com}. asdoc amount_of_money
+{res}{smcl}
+{res}{sf}{ul off}
